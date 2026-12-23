@@ -1,0 +1,14 @@
+h1 {
+  text-decoration: underline;
+  color: orange;
+}
+#main {
+  width: 300px;
+  height: 300px;
+  border: 1px solid black;
+  display: flex;
+
+}
+body {
+  background:lightgrey;
+}
